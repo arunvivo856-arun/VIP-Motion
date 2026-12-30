@@ -1,0 +1,41 @@
+{
+  "ui_or_catalog_present": [
+    "Home / brand header / logo resources",
+    "New Video / Edit Photo picker",
+    "Projects reopen-last-imported-media",
+    "Editor preview and timeline display",
+    "Trim range dialog",
+    "Video Effects panel",
+    "VIP Effect catalog (50 original preset definitions)",
+    "Body Effects panel",
+    "Photo Effects panel",
+    "Filters and Adjust panel",
+    "Text and Fonts panel",
+    "Audio and Music panel",
+    "Overlay panel",
+    "Transitions panel",
+    "Auto Captions panel",
+    "Background Remove panel",
+    "Speed and Reverse panel",
+    "Canvas and Ratio panel",
+    "Export settings panel",
+    "GitHub Actions debug APK workflow"
+  ],
+  "real_media_processing_currently_present": [
+    "Basic trim configuration passed to Media3 export path (not build/device verified)"
+  ],
+  "not_yet_real_processing": [
+    "Split and crop",
+    "Most video/photo/body effects",
+    "VIP Effect rendering",
+    "Speed/reverse rendering",
+    "Transitions",
+    "Overlay compositing and masks",
+    "Audio mixing and voice recording",
+    "Auto captions",
+    "AI background removal",
+    "Template rendering",
+    "Full timeline editing",
+    "Selectable export resolution and FPS"
+  ]
+}

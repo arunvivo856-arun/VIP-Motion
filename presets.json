@@ -1,0 +1,357 @@
+{
+  "name": "VIP Effect",
+  "version": "1.0",
+  "description": "Original editable effect preset concepts for VIP Motion. These are preset recipes/catalog entries, not rendered effects until the video-processing engine applies them.",
+  "presets": [
+    {
+      "id": "vipfx_01",
+      "name": "Gold Shine",
+      "category": "color",
+      "recipe": "gold metallic glow",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_02",
+      "name": "Silver Chrome",
+      "category": "color",
+      "recipe": "silver chrome highlights",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_03",
+      "name": "Diamond Sparkle",
+      "category": "light",
+      "recipe": "crystal sparkle overlay",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_04",
+      "name": "Neon Pulse",
+      "category": "light",
+      "recipe": "cyan purple glow pulse",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_05",
+      "name": "RGB Split",
+      "category": "glitch",
+      "recipe": "chromatic edge split",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_06",
+      "name": "VHS Retro",
+      "category": "retro",
+      "recipe": "scanlines and grain",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_07",
+      "name": "Film Grain",
+      "category": "retro",
+      "recipe": "fine film grain",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_08",
+      "name": "Cinematic Teal",
+      "category": "color",
+      "recipe": "teal shadows warm highlights",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_09",
+      "name": "Warm Sunset",
+      "category": "color",
+      "recipe": "warm orange grade",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_10",
+      "name": "Cold Blue",
+      "category": "color",
+      "recipe": "cool blue grade",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_11",
+      "name": "Black Gold",
+      "category": "color",
+      "recipe": "black and gold contrast",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_12",
+      "name": "Dream Glow",
+      "category": "light",
+      "recipe": "soft bloom",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_13",
+      "name": "Lens Flare",
+      "category": "light",
+      "recipe": "anamorphic flare",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_14",
+      "name": "Light Leak",
+      "category": "light",
+      "recipe": "warm light leak",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_15",
+      "name": "Flash Pop",
+      "category": "light",
+      "recipe": "white flash accent",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_16",
+      "name": "Zoom Burst",
+      "category": "motion",
+      "recipe": "radial zoom blur",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_17",
+      "name": "Camera Shake",
+      "category": "motion",
+      "recipe": "subtle handheld shake",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_18",
+      "name": "Smooth Push",
+      "category": "motion",
+      "recipe": "slow push in",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_19",
+      "name": "Whip Pan",
+      "category": "motion",
+      "recipe": "directional whip blur",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_20",
+      "name": "Spin Zoom",
+      "category": "motion",
+      "recipe": "spin with zoom",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_21",
+      "name": "Glitch Jitter",
+      "category": "glitch",
+      "recipe": "digital jitter",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_22",
+      "name": "Pixel Glitch",
+      "category": "glitch",
+      "recipe": "pixel displacement",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_23",
+      "name": "Wave Warp",
+      "category": "distort",
+      "recipe": "wave distortion",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_24",
+      "name": "Ripple",
+      "category": "distort",
+      "recipe": "water ripple",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_25",
+      "name": "Kaleido",
+      "category": "distort",
+      "recipe": "kaleidoscope symmetry",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_26",
+      "name": "Mirror X",
+      "category": "distort",
+      "recipe": "horizontal mirror",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_27",
+      "name": "Mirror Y",
+      "category": "distort",
+      "recipe": "vertical mirror",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_28",
+      "name": "Prism",
+      "category": "light",
+      "recipe": "prismatic refraction",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_29",
+      "name": "Rainbow Edge",
+      "category": "color",
+      "recipe": "rainbow edge tint",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_30",
+      "name": "Purple Haze",
+      "category": "color",
+      "recipe": "purple haze grade",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_31",
+      "name": "Cyberpunk",
+      "category": "color",
+      "recipe": "magenta cyan night grade",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_32",
+      "name": "Vintage 90s",
+      "category": "retro",
+      "recipe": "faded 90s film",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_33",
+      "name": "Sepia Film",
+      "category": "retro",
+      "recipe": "sepia film tone",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_34",
+      "name": "Noir",
+      "category": "color",
+      "recipe": "high contrast monochrome",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_35",
+      "name": "Soft Portrait",
+      "category": "portrait",
+      "recipe": "soft skin-tone lighting",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_36",
+      "name": "Bokeh Glow",
+      "category": "light",
+      "recipe": "background bokeh overlay",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_37",
+      "name": "Particle Dust",
+      "category": "overlay",
+      "recipe": "floating dust particles",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_38",
+      "name": "Star Spark",
+      "category": "overlay",
+      "recipe": "star sparkle overlay",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_39",
+      "name": "Smoke Drift",
+      "category": "overlay",
+      "recipe": "smoke overlay",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_40",
+      "name": "Fire Glow",
+      "category": "overlay",
+      "recipe": "warm flame glow overlay",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_41",
+      "name": "Motion Trail",
+      "category": "motion",
+      "recipe": "trailing motion echo",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_42",
+      "name": "Echo Frames",
+      "category": "motion",
+      "recipe": "frame echo trail",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_43",
+      "name": "RGB Zoom",
+      "category": "glitch",
+      "recipe": "RGB zoom pulse",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_44",
+      "name": "Beat Flash",
+      "category": "music",
+      "recipe": "beat-synced flash cue",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_45",
+      "name": "Beat Shake",
+      "category": "music",
+      "recipe": "beat-synced shake cue",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_46",
+      "name": "Velocity Ramp",
+      "category": "motion",
+      "recipe": "speed ramp cue",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_47",
+      "name": "Freeze Pop",
+      "category": "motion",
+      "recipe": "freeze-frame accent",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_48",
+      "name": "Blur Transition",
+      "category": "transition",
+      "recipe": "directional blur transition",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_49",
+      "name": "Glow Wipe",
+      "category": "transition",
+      "recipe": "glowing wipe transition",
+      "source": "Original VIP Effect preset"
+    },
+    {
+      "id": "vipfx_50",
+      "name": "Diamond Sweep",
+      "category": "transition",
+      "recipe": "crystal sweep transition",
+      "source": "Original VIP Effect preset"
+    }
+  ]
+}
